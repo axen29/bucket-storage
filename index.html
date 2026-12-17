@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bucket Storage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>Bucket Storage</h1>
+      <button id="btnNewBucket" class="btn primary full">Buat bucket</button>
+      <ul id="bucketList"></ul>
+      <div id="totalInfo" class="total"></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div id="crumb" class="crumb"></div>
+        <div class="actions">
+          <input id="search" type="text" placeholder="Cari nama...">
+          <button id="btnNewFolder" class="btn">Folder baru</button>
+          <button id="btnUpload" class="btn primary">Unggah file</button>
+          <button id="btnDelBucket" class="btn danger">Hapus bucket</button>
+          <input id="fileInput" type="file" multiple hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg">
+        </div>
+      </header>
+      <div id="dropzone" class="dropzone"></div>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
